@@ -149,9 +149,9 @@ def main(use_lane_detector=False, ex=False, save_video=False, half_image=False):
         
         if use_lane_detector:
             if half_image:
-            	cg = CameraGeometry(image_width=512, image_height=256)
+                cg = CameraGeometry(image_width=512, image_height=256)
             else:
-            	cg = CameraGeometry()
+                cg = CameraGeometry()
            
             if not ex:
                 ld = LaneDetector(model_path=Path("code/solutions/lane_detection/fastai_model.pth").absolute(), cam_geom=cg)
@@ -222,7 +222,7 @@ def main(use_lane_detector=False, ex=False, save_video=False, half_image=False):
                 if use_lane_detector:
                     viz = cv2.resize(viz, (400,200), interpolation = cv2.INTER_AREA)
                     image_rgb[0:viz.shape[0], 0:viz.shape[1],:] = viz
-					# white background for text
+                    # white background for text
                     image_rgb[10:130,-280:-10, : ] = [255,255,255]
                 draw_image_np(display, image_rgb)
 
