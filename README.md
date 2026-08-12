@@ -1,30 +1,106 @@
-[![DOI](https://zenodo.org/badge/314818745.svg)](https://zenodo.org/badge/latestdoi/314818745)
+# Algorithms for Automated Driving
 
-Algorithms for Automated Driving
-============================
+Implementation of fundamental autonomous-driving algorithms using **Python** and the **CARLA simulator**, based on the *Algorithms for Automated Driving* course by Thomas Fermi.
 
-![](book/Introduction/carla_vehicle_lanes.jpg "")
+The project covers the core components of an autonomous-driving pipeline, from camera perception and coordinate transformations to vehicle modeling and feedback control.
 
-Each chapter of this (mini-)book guides you in programming one important software component for automated driving. 
-Currently, this book contains three chapters: **Lane Detection**, **Control** and **Camera Calibration**. You will implement software that 
-* detects lane boundaries from a camera image using deep learning
-* controls steering wheel and throttle to keep the vehicle within the detected lane at the desired speed
-* determines how the camera is positioned and oriented with respect to the vehicle (a prerequisite to properly join the lane detection and the control module)
+## 🚗 Overview
 
-The software you will write is in python, and you will apply it in the [open-source driving simulator CARLA](https://carla.org/). Ideally, your computer is powerful enough to run CARLA, but if it is not, you can still work through the exercises. For the exercise on control there is a simplistic simulator that comes with this course. We recommend to work through the chapters in order, but if you want to, you can read the **Control** chapter, before the **Lane Detection** chapter.
+This project explores and implements algorithms commonly used in autonomous-driving systems:
 
-To work through this book, you
-* should understand the following math and physics concepts: derivative, integral, trigonometry, sine/cosine of an angle, matrix, vector, coordinate system, velocity, acceleration, angular velocity, cross product, rotation matrix
-* should be familiar with programming in python. In particular, you should be comfortable with multidimensional arrays in numpy. You do **not** need a powerful computer (see [Exercise Setup](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/Appendix/ExerciseSetup.html))
-* need to know what supervised learning is, and how to train a neural network with a deep learning framework like pytorch, fastai, tensorflow, keras, or something similar. This prerequisite is only necessary for the chapter on lane detection. If you do not fulfill it, you can skip this chapter, or study one of the [courses I recommend](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/LaneDetection/Segmentation.html) and then come back here.
+**Perception → Coordinate Transformation → Vehicle Modeling → Control → Simulation**
 
-If you find a bug in the exercise code or some confusing explanations in the book, please [raise an issue on github](https://github.com/thomasfermi/Algorithms-for-Automated-Driving). If you have questions about the material or want to connect with me or other students, please use [github discussions](https://github.com/thomasfermi/Algorithms-for-Automated-Driving/discussions). Once you finish the book or decide to stop working through it, please consider giving me some feedback by filling out [this questionnaire](https://forms.gle/TioqZiUsB5e5wSVG7) (If you open the link in your browser's incognito mode, the questionnaire should be anonymous).
+The implementations were tested and visualized using the CARLA autonomous-driving simulator.
 
-## Read the book!
-Please follow this [link](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/Introduction/intro.html)!
+## 🧠 Topics Covered
 
-## Discord
-As of 2021, we have a discord server 🥳. Please follow this [link](https://discord.gg/57YEzkCFHN) to join the community!
+### Camera & Perception
 
-## Help wanted!
-Are you interested in contributing to the book by adding a new chapter? Or do you have other ideas for improvements? Please let us know by joining the discussion [on github](https://github.com/thomasfermi/Algorithms-for-Automated-Driving/discussions/4)!
+* Camera calibration
+* Intrinsic and extrinsic camera parameters
+* Coordinate transformations
+* Image-to-world coordinate conversion
+* Lane detection
+* Deep-learning-based lane detection
+
+### Vehicle Modeling
+
+* Kinematic bicycle model
+* Vehicle state representation
+* Vehicle motion and steering relationships
+
+### Vehicle Control
+
+* PID control
+* Longitudinal and lateral control
+* Pure Pursuit
+* Trajectory tracking
+* Controller parameter tuning
+
+### CARLA Simulation
+
+* Sensor data processing
+* Vehicle control through CARLA
+* Autonomous lane following
+* Visualization and evaluation of vehicle behavior
+
+## 🛠️ Technologies
+
+* **Python**
+* **CARLA**
+* **PyTorch**
+* **NumPy**
+* **OpenCV**
+* **Matplotlib**
+* **Jupyter Notebook**
+
+## 📁 Repository Structure
+
+```text
+.
+├── notebooks/          # Jupyter notebooks and experiments
+├── src/                # Algorithm implementations
+├── results/            # Plots and experiment results
+├── media/              # Simulation screenshots/GIFs
+├── requirements.txt
+└── README.md
+```
+
+## 📊 Results
+
+### Lane Detection
+
+[Add a screenshot or GIF of the lane detection result here]
+
+### Pure Pursuit
+
+[Add a screenshot or GIF showing the vehicle following a reference trajectory]
+
+### PID Control
+
+[Add plots showing tracking performance and controller behavior]
+
+## 🔬 Key Takeaways
+
+Through this project, I gained practical experience with:
+
+* Translating mathematical models into executable vehicle-control algorithms
+* Working with coordinate frames used in autonomous-driving systems
+* Processing camera and sensor data
+* Designing and tuning feedback controllers
+* Evaluating autonomous-driving algorithms in simulation
+* Integrating perception and control components within CARLA
+
+## 📚 Course
+
+This project is based on:
+
+**Algorithms for Automated Driving — Thomas Fermi**
+
+https://thomasfermi.github.io/Algorithms-for-Automated-Driving/
+
+The original course material and repository are credited to Thomas Fermi. This repository contains my implementations, experiments, and results from working through the course.
+
+## 📌 Disclaimer
+
+This repository is primarily a learning and educational project. The implementations follow the structure and exercises provided by the original course.
