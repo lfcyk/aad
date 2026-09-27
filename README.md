@@ -68,17 +68,15 @@ The implementations were tested and visualized using the CARLA autonomous-drivin
 
 ## 📊 Results
 
-### Lane Detection
-
-[Add a screenshot or GIF of the lane detection result here]
+### Test Target Point
+<img width="544" height="450" alt="test_target_point" src="https://github.com/user-attachments/assets/62f98ed4-081b-4f5c-8b21-0c99fa175ba6" />
+<img width="580" height="452" alt="test_geometry" src="https://github.com/user-attachments/assets/a4bb4c7f-8180-4763-83e5-c55d832b9dc7" />
 
 ### Pure Pursuit
-
-[Add a screenshot or GIF showing the vehicle following a reference trajectory]
+<img width="1466" height="652" alt="control" src="https://github.com/user-attachments/assets/4c328a96-0c48-41e6-8109-b22994131a0e" />
 
 ### PID Control
 
-[Add plots showing tracking performance and controller behavior]
 
 ## 🔬 Key Takeaways
 
